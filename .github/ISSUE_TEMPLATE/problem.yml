@@ -1,0 +1,58 @@
+name: Report a problem
+description: Something in SysAdminTools Desktop doesn't work, or shows something wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public. Anyone can read what you write here.**
+        Please leave out server and computer names, IP addresses, user names, passwords, your company's name and log files. Check screenshots for them too.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the bottom left of the app.
+      placeholder: "for example 1.11.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Windows Server 2025
+        - Windows Server 2022
+        - Windows Server 2019
+        - Windows Server 2016
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which tool?
+      options:
+        - Installing, updating or signing in
+        - Dashboard
+        - Storage scan
+        - Network storage scan
+        - Network scanner
+        - SNMP topology
+        - LAN speed test
+        - Patch manager
+        - Permissions reporter
+        - AD reporter
+        - Lockout investigator
+        - Event log analyzer
+        - Something else, or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead? If there was an error message, please copy its text.
+    validations:
+      required: true
