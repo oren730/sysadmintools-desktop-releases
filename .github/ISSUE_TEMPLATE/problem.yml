@@ -7,6 +7,8 @@ body:
       value: |
         **This page is public. Anyone can read what you write here.**
         Please leave out server and computer names, IP addresses, user names, passwords, your company's name and log files. Check screenshots for them too.
+
+        **Found a security problem?** Please don't post it here. [Report it privately](https://github.com/oren730/sysadmintools-desktop-releases/security/advisories/new) instead, so it can be fixed before others can use it.
   - type: input
     id: version
     attributes:
